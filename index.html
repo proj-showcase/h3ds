@@ -181,62 +181,6 @@ LLM–RL Optimization">
   </div>
 </section>
 
-<!-- <section class="hero teaser">
-  <div class="container is-max-desktop">
-    <div class="hero-body">
-      <video id="teaser" autoplay muted loop playsinline height="100%">
-        <source src="./static/videos/teaser.mp4"
-                type="video/mp4">
-      </video>
-      
-      <h2 class="subtitle has-text-centered">
-         <span class="dnerf">Nerfies</span> turns selfie videos from your phone into
-        free-viewpoint
-        portraits.
-      </h2>
-      
-    </div>
-  </div>
-</section> -->
-<!--
-<section class="hero is-light is-small">
-  <div class="hero-body">
-    <div class="container">
-      <div id="results-carousel" class="carousel results-carousel">
-        <div class="item item-steve">
-          <video poster="" id="steve" autoplay controls muted loop playsinline height="100%">
-            <source src="./static/videos/steve.mp4"
-                    type="video/mp4">
-          </video>
-        </div>
-        <div class="item item-chair-tp">
-          <video poster="" id="chair-tp" autoplay controls muted loop playsinline height="100%">
-            <source src="./static/videos/chair-tp.mp4"
-                    type="video/mp4">
-          </video>
-        </div>
-        <div class="item item-shiba">
-          <video poster="" id="shiba" autoplay controls muted loop playsinline height="100%">
-            <source src="./static/videos/shiba.mp4"
-                    type="video/mp4">
-          </video>
-        </div>
-        <div class="item item-fullbody">
-          <video poster="" id="fullbody" autoplay controls muted loop playsinline height="100%">
-            <source src="./static/videos/fullbody.mp4"
-                    type="video/mp4">
-          </video>
-        </div>
-        <div class="item item-blueshirt">
-        <img src="./static/videos/a.gif" alt="1"  width="100" />
-        </div>
-        
-      </div>
-    </div>
-  </div>
-</section>
--->
-
 <section class="section">
   <div class="container is-max-desktop">
      <!-- Paper overview. -->
@@ -262,34 +206,34 @@ LLM–RL Optimization">
         <h2 class="title is-3">Abstract</h2>
         <div class="content has-text-justified">
         Language-driven 3D scene generation typically produces
-static layouts that neglect interaction requirements, often omit-
-ting task-implied objects and leaving user placement unde-
-fined. We introduce a unified framework for interaction-ready
-3D environment generation that connects language under-
-standing, spatial construction, and immersive virtual reality
-(VR) human–robot interaction (HRI). Our pipeline integrates
-three core modules: a Language-Driven Scene Representation
-(LDSR) that builds a scene graph of explicit and task-implied
-objects; a VR-Aware Object Role Classification (VR-ORC)
-module that classifies object roles, including the anchor; and
-Plan2Place, a reinforcement-learning placement policy that
-arranges objects under relational, geometric, navigability, and
-affordance constraints. The user’s viewpoint is then initialized
-near the anchor, and the scene is deployed in VR with
-visual and haptic feedback. On ALFRED-based tasks, VR-
-ORC improves key- and inference-role F1 by 34–51 points
-over a rule-based reading of the LDSR scene graph, but its
-gain on the anchor role, which determines the viewpoint, is
-small (1.9–2.9 F1 points). The generated scenes contain every
-required object for 72%–96% of instructions per task category,
-against 4%–20% for Holodeck. On constraint sets from two
-held-out LLMs, Plan2Place places and keeps reachable more
-key objects than DFS, MILP, and Z3, at the cost of lower
-scene-level completeness than DFS or MILP on some sets. A
-user study of an earlier version of Plan2Place and a VR check
-of viewpoint initialization complement these results. These
-results suggest that interaction requirements can be built into
-scene generation rather than appended post hoc
+        static layouts that neglect interaction requirements, often omit-
+        ting task-implied objects and leaving user placement unde-
+        fined. We introduce a unified framework for interaction-ready
+        3D environment generation that connects language under-
+        standing, spatial construction, and immersive virtual reality
+        (VR) human–robot interaction (HRI). Our pipeline integrates
+        three core modules: a Language-Driven Scene Representation
+        (LDSR) that builds a scene graph of explicit and task-implied
+        objects; a VR-Aware Object Role Classification (VR-ORC)
+        module that classifies object roles, including the anchor; and
+        Plan2Place, a reinforcement-learning placement policy that
+        arranges objects under relational, geometric, navigability, and
+        affordance constraints. The user’s viewpoint is then initialized
+        near the anchor, and the scene is deployed in VR with
+        visual and haptic feedback. On ALFRED-based tasks, VR-
+        ORC improves key- and inference-role F1 by 34–51 points
+        over a rule-based reading of the LDSR scene graph, but its
+        gain on the anchor role, which determines the viewpoint, is
+        small (1.9–2.9 F1 points). The generated scenes contain every
+        required object for 72%–96% of instructions per task category,
+        against 4%–20% for Holodeck. On constraint sets from two
+        held-out LLMs, Plan2Place places and keeps reachable more
+        key objects than DFS, MILP, and Z3, at the cost of lower
+        scene-level completeness than DFS or MILP on some sets. A
+        user study of an earlier version of Plan2Place and a VR check
+        of viewpoint initialization complement these results. These
+        results suggest that interaction requirements can be built into
+        scene generation rather than appended post hoc
         </p>
         </div>
       </div>
@@ -313,8 +257,8 @@ scene generation rather than appended post hoc
       <div class="column is-full-width">
         <h2 class="title is-3 has-text-centered">RESULTS</h2>
 
-        <!-- Interpolating.
-        <h3 class="title is-4 has-text-centered">3D INDOOR SCENE GENERATION</h3>
+        
+        <!-- <h3 class="title is-4 has-text-centered">3D INDOOR SCENE GENERATION</h3>
         <br/>
         
         <section class="hero is-light is-small">
@@ -358,95 +302,21 @@ scene generation rather than appended post hoc
               </div>
             </div>
           </div>
-        </section>  -->
+        </section> -->
 
-        <h2 class="subtitle has-text-centered">
-          <span class="dnerf">A comparison</span> of Our method and HOLODECK.
-       </h2>
+        <br/> 
 
-        <div class="content has-text-centered">
-          <p>
-            <span class="dnerf" style="color: black;">Room Type:</span> a living room.
-          </p>
-          <p>
-            <span class="dnerf" style="color: black;">Instruction:</span> Move a <span style="color: red;">credit card</span> from the <span style="color: orange;">coffee table</span> to the <span style="color: orange;">striped armchair</span>.
-          </p>
-        </div>
-
-        <div class="columns is-vcentered interpolation-panel">
-          <div class="column is-1 has-text-centered" style="text-align:right">
-            
-          </div>
-          <div class="content has-text-justified"></div>
-          <div class="columns is-vcentered interpolation-panel has-text-centered">
-            <div class="column is-1 has-text-centered">
-              <p style="text-align:center" class="dnerf"></p>
-            </div>
-          <div class="column is-10 has-text-centered">
-              <p class="is-bold" style="text-align:center; color:white;"> sample 2</p>
-              <img src="./static/images/scenes/sample2.png" alt="1"  width="800"/>
-          </div>
-        </div>
-          <!-- <div class="column is-2 has-text-centered" style="text-align:right">
-            <p class="dnerf" style="text-align:center">Input Frame</p>
-            <img src="./static/images/cvthead_sample1/s0811.png"
-                 alt="Interpolate start reference image." width="200"/>
-          </div> -->
-          <!-- <div class="column is-1 has-text-centered" style="text-align:right" width="200" > 
-          </div> -->
-
-          <!-- <div class="column is-3 has-text-centered" width="400" >
-            <p class="is-bold" style="text-align:center;"> HOLODECK </p>
-            <img src="./static/images/scenes/holodeck1.png" alt="1" width="500" />
-          </div>
-
-          <div class="column is-8 has-text-centered">
-            <p class="is-bold" style="text-align:center;"> OURS</p>
-            <img src="./static/images/scenes/ours1.png" width="800"/>
-          </div> -->
-        </div>
-
-        <br/>
-
-        <!--sample 2-->
-        <div class="content has-text-centered">
-          <p>
-            <span class="dnerf" style="color: black;">Room Type:</span> a kitchen.
-          </p>
-          <p>
-            <span class="dnerf" style="color: black;">Instruction:</span> Put <span style="color: green;">chilled</span> <span style="color: red;">bread</span> on the <span style="color: orange;">counter</span>.
-          </p>
-        </div>
-        
-  
-        <!-- Samples with baselines-->
-        <!-- <h2 class="subtitle has-text-centered">
-          <span class="dnerf"> Qualitative Comparison with Baseline Method </span>
-       </h2> -->
+      
         <div class="content has-text-justified">
         
         <!--sample 1-->
         <div class="columns is-vcentered interpolation-panel has-text-centered">
-          <div class="column is-1 has-text-centered">
-            <p style="text-align:center" class="dnerf"></p>
-          </div>
-
-          <div class="column is-10 has-text-centered">
-            <p class="is-bold" style="text-align:justified; color:white;"> sample 1</p>
-            <img src="./static/images/scenes/sample1.png" alt="1"  width="800"/>
-          </div>
-
-          <!-- <div class="column is-6 has-text-centered">
-            <p class="is-bold" style="text-align:justified; color:white;"> sample 2</p>
-            <img src="./static/images/scenes/room3.png" alt="1"  width="500"/>
-          </div> -->
-
         </div>
         <br/>
 
         <!--sample 2-->
-
-
+        <div class="columns is-vcentered interpolation-panel has-text-centered">
+        </div>
         <br/>
         <!-- More Samples -->
         <!-- <h2 class="subtitle has-text-centered">
@@ -499,7 +369,7 @@ scene generation rather than appended post hoc
           
         </div>
 
-        <div class="content has-text-justified">
+        <!-- <div class="content has-text-justified">
           <p>
             <span class="dnerf" style="color: black;">Room Type:</span> a living room
           </p> 
@@ -525,14 +395,14 @@ scene generation rather than appended post hoc
 
           <div class="column is-4 has-text-centered">
             <p class="is-bold" style="text-align:center"> Human </p>
-            <!-- <img src="./static/videos/sample1/human_pose.mp4"  width="200" /> --> 
+             
             <video width="500" autoplay loop muted>
               <source src="./static/videos/sample1/human_pose.mp4" type="video/mp4">
             </video>
           </div>
 
 
-        </div>
+        </div> -->
         <br/>
         <!--sample 1-->
 
@@ -555,25 +425,18 @@ scene generation rather than appended post hoc
             
           </div>
 
-          <div class="column is-4 has-text-centered">
-            <p class="is-bold" style="text-align:center"> Top-Down </p>
-            <img src="./static/videos/sample2/topdown_pose.gif" alt="1"  width="400"  alt="1" />
+          <div class="column is-6 has-text-centered">
+            <img src="./static/videos/sample2/light_house_unity_trail_with_robot_view.gif" alt="1"  width="800"  alt="1" />
           </div>
-
-          <div class="column is-4 has-text-centered">
-            <p class="is-bold" style="text-align:center"> Robot </p>
-            <img src="./static/videos/sample2/agent_pose.gif" alt="1"  width="400"  alt="1" />
-          </div>
-
-          <div class="column is-4 has-text-centered">
-            <p class="is-bold" style="text-align:center"> Human </p>
-            <!-- <img src="./static/videos/sample2/human_pose.mp4" alt="1"  width="200"  alt="1" /> -->
-            <video width="500" autoplay loop muted>
-              <source src="./static/videos/sample2/human_pose.mp4" type="video/mp4">
+          <div class="column is-6 has-text-centered">
+           <!-- <p class="is-bold" style="text-align:center"> Human </p> -->
+            <video width="800" autoplay loop muted>
+              <source src="./static/videos/sample2/human_card_pose_fixed.mp4" width="800" height="600" type="video/mp4">
             </video>
           </div>
-          </div>
 
+          </div>
+           
 
         </div>
         <br/>
@@ -598,21 +461,12 @@ scene generation rather than appended post hoc
             
           </div>
 
-          <div class="column is-4 has-text-centered">
-            <p class="is-bold" style="text-align:center"> Top-Down </p>
-            <img src="./static/videos/sample3/topdown_pose.gif" alt="1"  width="400"  alt="1" />
+          <div class="column is-6 has-text-centered">
+            <img src="./static/videos/sample3/cool_house_unity_trail_with_robot_view.gif" alt="1"  width="800" height="600" alt="1" />
           </div>
-
-          <div class="column is-4 has-text-centered">
-            <p class="is-bold" style="text-align:center"> Robot </p>
-            <img src="./static/videos/sample3/agent_pose.gif" alt="1"  width="400"  alt="1" />
-          </div>
-
-          <div class="column is-4 has-text-centered">
-            <p class="is-bold" style="text-align:center"> Human </p>
-            <!-- <img src="./static/videos/sample3/human_pose.mp4" alt="1"  width="200"  alt="1" /> -->
-            <video width="500" autoplay loop muted>
-              <source src="./static/videos/sample3/human_pose.mp4" type="video/mp4">
+          <div class="column is-6 has-text-centered">
+            <video width="800" autoplay loop muted>
+              <source src="./static/videos/sample3/human_bread_pose_fixed.mp4" type="video/mp4">
             </video>
           </div>
 
@@ -642,28 +496,51 @@ scene generation rather than appended post hoc
          
        </div>
 
-       <div class="column is-4 has-text-centered">
-         <p class="is-bold" style="text-align:center"> Top-Down </p>
-         <img src="./static/videos/sample4/topdown_pose.gif" alt="1"  width="400"  alt="1" />
-       </div>
+        <div class="column is-6 has-text-centered">
+            <img src="./static/videos/sample4/heat_house_tomato_unity_trail_with_robot_view.gif" alt="1"  width="900"  alt="1" />
+          </div>
 
-       <div class="column is-4 has-text-centered">
-         <p class="is-bold" style="text-align:center"> Robot </p>
-         <img src="./static/videos/sample4/agent_pose.gif" alt="1"  width="400"  alt="1" />
-       </div>
-
-       <div class="column is-4 has-text-centered">
-         <p class="is-bold" style="text-align:center"> Human </p>
-         <!-- <img src="./static/videos/sample3/human_pose.mp4" alt="1"  width="200"  alt="1" /> -->
-         <video width="500" autoplay loop muted>
-           <source src="./static/videos/sample4/human_pose.mp4" type="video/mp4">
+       <div class="column is-6 has-text-centered">
+         <video width="600" autoplay loop muted>
+           <source src="./static/videos/sample4/human_pose.mp4" height="600" type="video/mp4">
          </video>
        </div>
 
 
      </div>
      <br/>
-     <!--sample 4-->
+     <!--sample 5-->
+     <div class="column is-2 has-text-justified">
+          
+     </div>
+
+     <div class="content has-text-justified">
+       <p>
+         <span class="dnerf" style="color: black;">Room Type:</span> an apartment
+       </p> 
+       <p>
+         <span class="dnerf" style="color: black;">Instruction:</span> Put a <span style="color: green;">heat</span> <span style="color: red;">tomato</span> on the <span style="color: orange;">end table</span>.
+       </p> 
+     </div>
+
+     <div class="columns is-vcentered interpolation-panel">
+       <div class="column is-1 has-text-centered" style="text-align:right">
+         
+       </div>
+
+        <div class="column is-6 has-text-centered">
+            <img src="./static/videos/sample5/heat_house_unity_trail_with_robot_view.gif" alt="1"  width="900"  alt="1" />
+          </div>
+
+         <div class="column is-6 has-text-centered">
+         <video width="600" autoplay loop muted>
+           <source src="./static/videos/sample5/human_pose_fixed_1.mp4" height="600" type="video/mp4">
+         </video>
+       </div>
+
+
+     </div>
+     <br/>
 
  </div>
 
